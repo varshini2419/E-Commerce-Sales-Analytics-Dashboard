@@ -6,6 +6,8 @@ This project is an interactive **E-Commerce Sales Analytics Dashboard** created 
 ## Dashboard Preview
 ![Dashboard Preview](dashboard.png)
 
+google document : https://docs.google.com/document/d/18_cQZEruQX_57pKgyAQwqK1gmHlvMDQqnHRo1PKzttw/edit?usp=sharing
+
 ## Objective
 The main objective of this project is to understand e-commerce sales performance and convert raw sales data into useful business insights.
 
